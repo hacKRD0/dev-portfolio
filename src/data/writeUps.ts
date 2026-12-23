@@ -88,9 +88,9 @@ export const writeUps: WriteUp[] = [
       {
         heading: 'Verified outcomes',
         paragraphs: [
-          'The Playfield work that moved through this development path produced measured results, not a ticket count. InstancedMesh fine-grid batching cut 1,000-wall draw calls 93 percent, from 37,806 to 2,647. Browser retained heap fell 67 percent, from 457.6 to 149.9 MiB. Scene-open latency fell 91 percent, from 22.4 s to 1.93 s. Orbit frame p95 fell 94 percent, from 884.9 to 54.6 ms.',
+          'The Playfield work that moved through this development path produced measured results. InstancedMesh fine-grid batching cut 1,000-wall draw calls 93 percent, from 37,806 to 2,647. Browser retained heap fell 67 percent, from 457.6 to 149.9 MiB. Scene-open latency fell 91 percent, from 22.4 s to 1.93 s. Orbit frame p95 fell 94 percent, from 884.9 to 54.6 ms.',
           'At 20 walls, draw calls fell from 842 to 61, and the scene locked 60 fps with a 16.7 ms p95 on a hardware GPU. The same product surface is covered by the 22-table D1/Drizzle BIM schema, 433 unit tests, and 29/29 Playwright E2E tests.',
-          'A later write-up covers the checked-in verification skills and the Chromium Playwright harness that capture those measurements.',
+          'The checked-in verification skills and Chromium Playwright harness that captured those measurements are described in Custom data-driven skills for verification and review.',
         ],
       },
     ],

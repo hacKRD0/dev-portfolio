@@ -73,7 +73,7 @@ const Resume: React.FC = () => {
             </div>
           </div>
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6 text-center max-w-3xl mx-auto">
-            AI engineering across healthcare, analytics, talent technology, and startups. Full-stack and data work support those systems.
+            AI engineering across healthcare, analytics, talent technology, and startups, including the full-stack and data systems around those products.
           </p>
           <div className="space-y-6">
             {experience.map((exp) => (

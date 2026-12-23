@@ -78,13 +78,13 @@ const Projects: React.FC = () => {
     <div className="min-h-screen bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-100">
       <DocumentHead
         title="Projects | Keshava Rajavaram"
-        description="Selected AI and product projects by Keshava Rajavaram, with earlier student work kept available below."
+        description="AI and product projects by Keshava Rajavaram, including earlier engineering work."
       />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
         <div className="mb-10 text-center">
           <h1 className="text-3xl font-bold mb-2">Projects</h1>
           <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            Recent AI and product work first. Earlier student projects stay reachable below.
+            AI platforms, product work, and earlier engineering projects.
           </p>
         </div>
 

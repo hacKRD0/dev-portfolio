@@ -39,7 +39,7 @@ export const competencies: Competency[] = [
     iconColor: 'text-pink-500',
     title: 'Full-Stack Development',
     description:
-      'Product engineering across React, 3D web, and API services, kept secondary to the AI systems work.',
+      'Product engineering across React, 3D web, and API services that ship with the AI systems.',
     skills: [
       'React',
       'Next.js',

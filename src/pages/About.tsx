@@ -28,7 +28,7 @@ const About: React.FC = () => {
       <AboutHero
         title="Keshava Rajavaram"
         role="AI Engineer"
-        paragraph="I build production AI systems: multi-agent applications, evaluation and observability, and autonomous coding-agent infrastructure. I have 3+ years of experience across healthcare, analytics, talent technology, and startups. Full-stack and data work support that AI engineering, and they stay secondary on this site."
+        paragraph="I build production AI systems: multi-agent applications, evaluation and observability, and autonomous coding-agent infrastructure. I have 3+ years of experience across healthcare, analytics, talent technology, and startups. I also ship the full-stack and data systems around those AI products."
         secondaryParagraph="I currently work as an AI Engineer at DaVita on the AI assistant for nephrologists, and as Founding Engineer, Platform & AI at Trikona. At DaVita I designed the core orchestrator and cut evaluation cycles by 90%+ and multi-agent latency by 60%. At Trikona I built a 24/7 unattended Playfield development workflow with a human merge gate, plus a remote coding-agent platform on a VPS. Before that I shipped a production analytics agent platform at 85SIXTY."
         imageUrl="/assets/dp.jpeg"
         linkedInUrl="https://www.linkedin.com/in/keshava-rd/"
@@ -126,7 +126,7 @@ const About: React.FC = () => {
           </div>
         </div>
         <p className="text-center text-gray-600 dark:text-gray-400 mb-6 max-w-2xl mx-auto">
-          Recent AI and product work. Earlier student projects stay on the projects page.
+          Recent AI platforms, computer vision, and product work.
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
           {featuredProjects.map((project) => (
