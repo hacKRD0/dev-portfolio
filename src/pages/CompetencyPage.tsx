@@ -2,6 +2,7 @@ import React from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { competencies } from '../data/competenciesData';
 import CompetencyDetail from '../components/CompetencyDetail';
+import DocumentHead from '../components/DocumentHead';
 
 const CompetencyPage: React.FC = () => {
   const { title } = useParams<{ title: string }>();
@@ -20,6 +21,10 @@ const CompetencyPage: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-900 py-12 px-4 sm:px-6 lg:px-8">
+      <DocumentHead
+        title={`${competency.title} | Keshava Rajavaram`}
+        description={competency.description}
+      />
       <div className="max-w-7xl mx-auto">
         <button
           onClick={() => navigate(-1)}

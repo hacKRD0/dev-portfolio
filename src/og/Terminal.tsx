@@ -1,7 +1,7 @@
 import { Container, Box } from './shared';
 
 export default function Terminal({
-  command = '> building robust, scalable apps → keshava.rajavaram.com',
+  command = '> AI engineering at keshava.rajavaram.com',
 }: { command?: string }) {
   return (
     <Container bg="#0D0F14">

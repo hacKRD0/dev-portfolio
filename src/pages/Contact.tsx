@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import DocumentHead from '../components/DocumentHead';
 
 const Contact: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -56,14 +57,20 @@ const Contact: React.FC = () => {
 
       setSubmitted(true);
       setFormData({ name: '', email: '', message: '', honeypot: '' }); // Reset form
-    } catch (error: any) {
+    } catch (error: unknown) {
       console.error('Submission error:', error);
-      setFormError(error.message || 'An unexpected error occurred.');
+      const message =
+        error instanceof Error ? error.message : 'An unexpected error occurred.';
+      setFormError(message);
     }
   };
 
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-100 flex items-center justify-center">
+      <DocumentHead
+        title="Contact | Keshava Rajavaram"
+        description="Contact Keshava Rajavaram, AI Engineer."
+      />
       <div className="container mx-auto px-4 py-10 text-center">
         {/* Title */}
         <h1 className="text-3xl font-bold font-kalam mb-4">Get in Touch!</h1>

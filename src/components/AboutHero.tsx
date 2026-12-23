@@ -5,7 +5,9 @@ import { SiLeetcode } from 'react-icons/si';
 
 const AboutHero: React.FC<AboutHeroProps> = ({
   title,
+  role,
   paragraph,
+  secondaryParagraph,
   imageUrl,
   linkedInUrl = 'https://linkedin.com/in/your-linkedin-profile',
   githubUrl = 'https://github.com/your-github-profile',
@@ -16,23 +18,30 @@ const AboutHero: React.FC<AboutHeroProps> = ({
       className="
       w-full max-w-6xl mx-auto px-4 py-10
       flex flex-col-reverse md:flex-row justify-center items-center gap-8
-      text-center
+      text-center md:text-left
     "
     >
-      {/* Text Content - Left Side */}
-      <div className="w-full md:w-1/2 flex flex-col items-center">
+      <div className="w-full md:w-1/2 flex flex-col items-center md:items-start">
         {title && (
-          <h2 className="text-2xl md:text-3xl font-bold mb-4 text-gray-800 dark:text-gray-100">
+          <h1 className="text-3xl md:text-4xl font-bold mb-2 text-gray-800 dark:text-gray-100">
             {title}
-          </h2>
+          </h1>
         )}
-        <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6 text-md text-justify">
+        {role && (
+          <p className="text-lg md:text-xl font-semibold text-blue-700 dark:text-blue-300 mb-4">
+            {role}
+          </p>
+        )}
+        <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-4 text-md">
           {paragraph}
         </p>
+        {secondaryParagraph && (
+          <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6 text-md">
+            {secondaryParagraph}
+          </p>
+        )}
 
-        {/* Social Buttons (Unified Light-Mode Style) */}
-        <div className="flex flex-wrap gap-4">
-          {/* View LinkedIn Button */}
+        <div className="flex flex-wrap justify-center md:justify-start gap-4">
           <a
             href={linkedInUrl}
             target="_blank"
@@ -50,9 +59,9 @@ const AboutHero: React.FC<AboutHeroProps> = ({
           >
             <FaLinkedin className="text-xl lg:mr-2" />
             <span className="hidden lg:inline">View LinkedIn</span>
+            <span className="sr-only lg:hidden">View LinkedIn</span>
           </a>
 
-          {/* View GitHub Button */}
           <a
             href={githubUrl}
             target="_blank"
@@ -70,8 +79,8 @@ const AboutHero: React.FC<AboutHeroProps> = ({
           >
             <FaGithub className="text-xl lg:mr-2" />
             <span className="hidden lg:inline">View GitHub</span>
+            <span className="sr-only lg:hidden">View GitHub</span>
           </a>
-          {/* View Leetcode Button */}
           <a
             href={leetcodeUrl}
             target="_blank"
@@ -89,16 +98,16 @@ const AboutHero: React.FC<AboutHeroProps> = ({
           >
             <SiLeetcode className="text-xl lg:mr-2" />
             <span className="hidden lg:inline">View Leetcode</span>
+            <span className="sr-only lg:hidden">View Leetcode</span>
           </a>
         </div>
       </div>
 
-      {/* Right Side - Image */}
       <div className="w-full md:w-1/3 flex justify-center">
         <img
           src={imageUrl}
-          alt="About me"
-          className="rounded-full shadow-md w-full max-w-sm md:max-w-md"
+          alt="Keshava Rajavaram"
+          className="rounded-full shadow-md w-48 h-48 sm:w-64 sm:h-64 md:w-full md:h-auto md:max-w-sm object-cover"
         />
       </div>
     </section>

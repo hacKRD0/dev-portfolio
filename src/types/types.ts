@@ -1,7 +1,9 @@
 // src/types.ts
 export interface AboutHeroProps {
   title?: string;
+  role?: string;
   paragraph: string;
+  secondaryParagraph?: string;
   imageUrl: string;
   linkedInUrl?: string;
   githubUrl?: string;

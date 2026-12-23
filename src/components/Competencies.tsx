@@ -1,25 +1,20 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { competencies } from '../data/competenciesData';
 import TechPill from './TechPill';
 
 const CompetenciesSection: React.FC = () => {
-  const navigate = useNavigate();
-
-  const handleCardClick = (competencyTitle: string) => {
-    navigate(`/competencies/${encodeURIComponent(competencyTitle.toLowerCase().replace(/\s+/g, '-'))}`);
-  };
-
   return (
     <section className="container mx-auto px-4 py-10">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
         {competencies.map((competency, index) => {
           const IconComponent = competency.icon;
+          const href = `/competencies/${encodeURIComponent(competency.title.toLowerCase().replace(/\s+/g, '-'))}`;
           return (
-            <div
+            <Link
               key={index}
-              onClick={() => handleCardClick(competency.title)}
-              className="flex flex-col items-center text-center border border-gray-300 dark:border-gray-700 rounded-lg p-6 bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-shadow cursor-pointer transform hover:-translate-y-1"
+              to={href}
+              className="flex flex-col items-center text-center border border-gray-300 dark:border-gray-700 rounded-lg p-6 bg-white dark:bg-gray-800 shadow-md hover:shadow-lg transition-shadow cursor-pointer transform hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-blue-500"
             >
               {/* Icon */}
               <div className="p-3 bg-gray-100 dark:bg-gray-700 rounded-full">
@@ -47,7 +42,7 @@ const CompetenciesSection: React.FC = () => {
                   </span>
                 )}
               </div>
-            </div>
+            </Link>
           );
         })}
       </div>

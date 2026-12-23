@@ -5,6 +5,7 @@ import { projectsData } from '../assets/projectDetails.json';
 import { AnimatePresence, motion } from 'framer-motion';
 import { FaArrowLeftLong, FaArrowRightLong } from 'react-icons/fa6';
 import TechPill from '../components/TechPill';
+import DocumentHead from '../components/DocumentHead';
 
 const ProjectDetails: React.FC = () => {
   const { projectId } = useParams();
@@ -43,6 +44,10 @@ const ProjectDetails: React.FC = () => {
   if (!project) {
     return (
       <div className="relative min-h-screen bg-gray-900 text-gray-100 dark:bg-gray-50 dark:text-gray-800">
+        <DocumentHead
+          title="Project not found | Keshava Rajavaram"
+          description="The requested project could not be found."
+        />
         {/* Back to Projects Link */}
         <div className="absolute top-4 left-4">
           <Link
@@ -75,6 +80,10 @@ const ProjectDetails: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-100">
+      <DocumentHead
+        title={`${project.title} | Keshava Rajavaram`}
+        description={project.shortDescription}
+      />
       <div className="container mx-auto px-4 py-10">
         <div className="w-full mb-4 self-start justify-start">
           <Link

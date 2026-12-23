@@ -11,6 +11,7 @@ const Navbar: React.FC<NavbarProps> = ({ darkMode, setDarkMode }) => {
 
   const navLinks = [
     { name: 'About', path: '/about' },
+    { name: 'Write-ups', path: '/write-ups' },
     { name: 'Resume', path: '/resume' },
     { name: 'Projects', path: '/projects' },
     { name: 'Contact', path: '/contact' },
@@ -58,7 +59,7 @@ const Navbar: React.FC<NavbarProps> = ({ darkMode, setDarkMode }) => {
             ))}
 
             {/* Contact Info */}
-            <div className="hidden md:flex items-center space-x-4">
+            <div className="hidden lg:flex items-center space-x-4">
               <a 
                 href={`mailto:${email}`} 
                 className="flex items-center text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors"
@@ -103,6 +104,8 @@ const Navbar: React.FC<NavbarProps> = ({ darkMode, setDarkMode }) => {
                          hover:text-gray-900 dark:hover:text-white
                          focus:outline-none"
               onClick={handleMenuToggle}
+              aria-expanded={isOpen}
+              aria-label={isOpen ? 'Close menu' : 'Open menu'}
             >
               {isOpen ? (
                 /* Close Icon (X) */

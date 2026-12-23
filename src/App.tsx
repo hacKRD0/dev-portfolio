@@ -10,6 +10,8 @@ import ProjectDetails from './pages/ProjectDetails';
 import Projects from './pages/Projects';
 import Contact from './pages/Contact';
 import CompetencyPage from './pages/CompetencyPage';
+import WriteUps from './pages/WriteUps';
+import WriteUpPage from './pages/WriteUpPage';
 import ScrollToTop from './components/ScrollToTop';
 
 const App: React.FC = () => {
@@ -49,8 +51,10 @@ const App: React.FC = () => {
               <Route path="/projects" element={<Projects />} />
               <Route path="/projects/:projectId" element={<ProjectDetails />} />
               <Route path="/competencies/:title" element={<CompetencyPage />} />
+              <Route path="/write-ups" element={<WriteUps />} />
+              <Route path="/write-ups/:slug" element={<WriteUpPage />} />
               <Route path="/contact" element={<Contact />} />
-              <Route path="*" element={<h1>Not Found</h1>} />
+              <Route path="*" element={<h1 className="p-10 text-center">Not Found</h1>} />
             </Routes>
           </main>
           <Footer />

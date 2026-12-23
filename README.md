@@ -7,7 +7,7 @@ This is the source code for my personal website and portfolio, built with React,
 - Responsive design with a mobile-first approach
 - Dark mode / light mode toggle
 - Smooth scrolling and animations
-- Resume and projects pages
+- Resume, projects, and write-up pages
 - Contact page with email and LinkedIn links
 - Links to my GitHub and LinkedIn profiles
 

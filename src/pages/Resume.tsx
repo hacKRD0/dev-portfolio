@@ -7,13 +7,18 @@ import CertificationBlock from '../components/CertificationBlock';
 import SkillsBlock from '../components/SkillsBlock';
 import resumeData from '../assets/resumeData.json';
 import resumePDF from '../assets/Keshava_Rajavaram_Resume.pdf';
-import { FiDownload } from 'react-icons/fi'; // Using FiDownload instead of FaDownload
+import { FiDownload } from 'react-icons/fi';
+import DocumentHead from '../components/DocumentHead';
 
 const { education, experience, certifications } = resumeData;
 
 const Resume: React.FC = () => {
   return (
     <div className="min-h-screen bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-100">
+      <DocumentHead
+        title="Resume | Keshava Rajavaram"
+        description="Resume for Keshava Rajavaram, AI Engineer. Production multi-agent systems, evaluation, observability, and autonomous coding-agent infrastructure."
+      />
       <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
         {/* PAGE HEADER */}
         <div className="flex flex-row justify-between items-center mb-10">
@@ -68,7 +73,7 @@ const Resume: React.FC = () => {
             </div>
           </div>
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6 text-center max-w-3xl mx-auto">
-            Production engineering across healthcare, analytics, talent technology, and startups.
+            AI engineering across healthcare, analytics, talent technology, and startups. Full-stack and data work support those systems.
           </p>
           <div className="space-y-6">
             {experience.map((exp) => (

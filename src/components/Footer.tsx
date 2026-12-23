@@ -1,11 +1,7 @@
 import React from 'react';
-import { FaLinkedin, FaGithub } from 'react-icons/fa'; // Example icons from react-icons
+import { FaLinkedin, FaGithub } from 'react-icons/fa';
 
-interface FooterProps {
-  // Add any props if needed (e.g., custom text, social links, etc.)
-}
-
-const Footer: React.FC<FooterProps> = () => {
+const Footer: React.FC = () => {
   return (
     <footer className="bg-gray-200 dark:bg-gray-800 py-6">
       <div className="container mx-auto px-4 flex flex-col items-center justify-between md:flex-row">
@@ -21,6 +17,7 @@ const Footer: React.FC<FooterProps> = () => {
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors"
+            aria-label="LinkedIn"
           >
             <FaLinkedin className="w-5 h-5" />
           </a>
@@ -30,6 +27,7 @@ const Footer: React.FC<FooterProps> = () => {
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors"
+            aria-label="GitHub"
           >
             <FaGithub className="w-5 h-5" />
           </a>
